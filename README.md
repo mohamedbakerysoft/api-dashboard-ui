@@ -45,6 +45,9 @@ npm run typecheck
 npm run build
 ```
 
+The ready-to-enable CI definition is in `.github/workflow-examples/ci.yml`. Move it to
+`.github/workflows/ci.yml` to activate GitHub Actions.
+
 ## License
 
 MIT
